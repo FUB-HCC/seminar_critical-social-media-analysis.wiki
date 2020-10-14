@@ -1,5 +1,5 @@
 # Instructors
-[Dr. Simon David Hirsbrunner](https://www.mi.fu-berlin.de/en/inf/groups/hcc/members/postdocs/hirsbrunner.html) simon.hirsbrunner[at]fu-berlin.de
+[Dr. Simon David Hirsbrunner](https://www.mi.fu-berlin.de/en/inf/groups/hcc/members/postdocs/hirsbrunner.html) simon.hirsbrunner[at]fu-berlin.de<br/>
 [Michael Tebbe, MSc](https://www.mi.fu-berlin.de/en/inf/groups/hcc/members/researchers/tebbe.html) michael.tebbe[at]fu-berlin.de
 
 # Seminar introduction
