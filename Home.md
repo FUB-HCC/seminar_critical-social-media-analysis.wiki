@@ -12,12 +12,12 @@ The thematic focus of analysis lies on the characterization and evaluation of de
 While students will experiment with various tools for data extraction, visualization and analysis, the main objective of the seminar is to enable a critical evaluation of methods and their contribution to knowledge creation concerning digitally-mediated social interaction. This includes the entanglement of approaches such as Grounded Theory (qualitative coding), digital ethnography and machine learning. In particular, data science methods promise new investigative opportunities and a scalability to larger datasets, which are common in the analysis of social media data. Students will learn how to make data science methods productive, while at the same time grounding their investigation in empirically-observable social practice by use of qualitative methods. To do so, students will be introduced to human-centered research approaches pushed forward by the HCC Research Group at FU.</details>
 
 ## Organization
-The seminar will take place digitally per _WebEx Meetings_, which you can download here: https://www.webex.com/downloads.html/<br/>
+<details><summary>Click to expand!</summary>The seminar will take place digitally per _WebEx Meetings_, which you can download here: https://www.webex.com/downloads.html/<br/>
 Participants agree and act according to the following Code of Conduct: https://www.fu-berlin.de/en/universitaet/profil/studium_lehre/code-of-conduct<br/>
-Asynchronious learning (between sessions) will be organized here on this Github Repository. Please provide your Github user name to simon.hirsbrunner@fu-berlin.de and you will be added to the repository as a contributor. <br/>
+Asynchronious learning (between sessions) will be organized here on this Github Repository. Please provide your Github user name to simon.hirsbrunner@fu-berlin.de and you will be added to the repository as a contributor.</details> <br/>
 
 ## Seminar plan
--- preliminary --
+<details><summary>Click to expand!</summary>-- preliminary --
 
 * 4.11.20   Welcome, introduction and organization
 
@@ -49,3 +49,4 @@ Asynchronious learning (between sessions) will be organized here on this Github 
 * 18.2.21   Seminar projects - final presentations (II) and seminar feedback
 
 * 25.2.21   Open session
+</details>
