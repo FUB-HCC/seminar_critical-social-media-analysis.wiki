@@ -17,33 +17,33 @@ Asynchronious learning (between sessions) will be organized here on this Github 
 ## Seminar plan
 -- preliminary --
 
-* 4.11.   Welcome, introduction and organization
+* 4.11.20   Welcome, introduction and organization
 
-* 12.11.  Analyzing communities, social debate and controversy on social media platforms - how and why?
+* 12.11.20  Analyzing communities, social debate and controversy on social media platforms - how and why?
 
-19.11.	Exploration and data collection - theory and tools
+* 19.11.20  Exploration and data collection - theory and tools
 
-26.11. 	Machine Learning (language models)
+* 26.11.20  Machine Learning (language models)
 
-3.12.   Machine Learning (clustering and visualization) 
+* 3.12.20   Machine Learning (clustering and visualization) 
 
-10.12.  Qualitative Research Methods - Grounded Theory, content and discourse analysis
+* 10.12.20  Qualitative Research Methods - Grounded Theory, content and discourse analysis
 
-17.12.  Platform-specific practice: how do people interact with/on YouTube? How is this different from behavior on Twitter, Telegram, 
+* 17.12.20  Platform-specific practice: how do people interact with/on YouTube? How is this different from behavior on Twitter, Telegram, 
      Instagram?
 
-7.1.    Seminar project pitches and collaborative brainstorming (I): climate controversies
+* 7.1.21    Seminar project pitches and collaborative brainstorming (I): climate controversies
 
-14.1.   Seminar project pitches and collaborative brainstorming (II): COVID-19 controversies
+* 14.1.21   Seminar project pitches and collaborative brainstorming (II): COVID-19 controversies
 
-21.1.   Mixed methods analysis in social media analysis - opportunities and challenges
+* 21.1.21   Mixed methods analysis in social media analysis - opportunities and challenges
 
-28.1.   FATE - Fairness, Accountability, Transparency and Ethics in social media research (I) - focus on FLOSS
+* 28.1.21   FATE - Fairness, Accountability, Transparency and Ethics in social media research (I) - focus on FLOSS
 
-4.2.    FATE - Fairness, Accountability, Transparency and Ethics in social media research (I) - focus on open data and privacy.
+* 4.2.21    FATE - Fairness, Accountability, Transparency and Ethics in social media research (I) - focus on open data and privacy.
 
-11.2.   Seminar projects - final presentations (I)
+* 11.2.21   Seminar projects - final presentations (I)
 
-18.2.   Seminar projects - final presentations (II) and seminar feedback
+* 18.2.21   Seminar projects - final presentations (II) and seminar feedback
 
-25.2.   Open session
+* 25.2.21   Open session
