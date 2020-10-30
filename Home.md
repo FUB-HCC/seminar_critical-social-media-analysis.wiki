@@ -17,9 +17,9 @@ Asynchronious learning (between sessions) will be organized here on this Github 
 ## Seminar plan
 -- preliminary --
 
-4.11.   Welcome, introduction and organization
+* 4.11.   Welcome, introduction and organization
 
-12.11. 	Analyzing communities, social debate and controversy on social media platforms - how and why?
+* 12.11.  Analyzing communities, social debate and controversy on social media platforms - how and why?
 
 19.11.	Exploration and data collection - theory and tools
 
