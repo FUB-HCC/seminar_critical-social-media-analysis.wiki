@@ -14,7 +14,7 @@ While students will experiment with various tools for data extraction, visualiza
 ## Organization
 <details><summary>Click to expand!</summary>The seminar will take place digitally per _WebEx Meetings_, which you can download here: https://www.webex.com/downloads.html/<br/>
 Participants agree and act according to the following Code of Conduct: https://www.fu-berlin.de/en/universitaet/profil/studium_lehre/code-of-conduct<br/>
-Asynchronious learning (between sessions) will be organized here on this Github Repository. Please provide your Github user name to simon.hirsbrunner@fu-berlin.de and you will be added to the repository as a contributor.</details> <br/>
+Asynchronious learning (between sessions) will be organized here on this Github Repository. Please provide your Github user name to simon.hirsbrunner@fu-berlin.de and you will be added to the repository as a contributor.<br/></details> 
 
 ## Seminar plan
 <details><summary>Click to expand!</summary>-- preliminary --
