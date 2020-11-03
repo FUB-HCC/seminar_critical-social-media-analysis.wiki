@@ -50,3 +50,9 @@ Asynchronious learning (between sessions) will be organized here on this Github 
 
 * 25.2.21   Open session
 </details>
+
+## Literature
+<details><summary>Click to expand!</summary>
+We will gather and share all the literature for the seminar in this Zotero library:
+https://www.zotero.org/groups/2601323/seminar_critical_social_media_analysis
+Please use the link to request access. Due to copy rights, access can only be granted to seminar participants.<br/></details> 
