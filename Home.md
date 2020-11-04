@@ -34,9 +34,9 @@ Asynchronious learning (between sessions) will be organized here on this Github 
 * 17.12.20  Platform-specific practice: how do people interact with/on YouTube? How is this different from behavior on Twitter, Telegram, 
      Instagram?
 
-* 7.1.21    Seminar project pitches and collaborative brainstorming (I): climate controversies
+* 7.1.21    Seminar project pitches and collaborative brainstorming (I)
 
-* 14.1.21   Seminar project pitches and collaborative brainstorming (II): COVID-19 controversies
+* 14.1.21   Seminar project pitches and collaborative brainstorming (II)
 
 * 21.1.21   Mixed methods analysis in social media analysis - opportunities and challenges
 
