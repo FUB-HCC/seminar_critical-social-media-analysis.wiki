@@ -1,8 +1,8 @@
 # Critical social media analysis using mixed methods
 MA Seminar for computer scientists in the WiSe 2020/21 (2SWS), taking place weekly on Thursday 4 - 6 pm
 ## Instructors
-[Dr. Simon David Hirsbrunner](https://www.mi.fu-berlin.de/en/inf/groups/hcc/members/postdocs/hirsbrunner.html) simon.hirsbrunner[at]fu-berlin.de<br/>Consultation hours: Mon 11-12h [WebEx link](https://fu-berlin.webex.com/meet/simon.hirsbrunner (email beforehand)
-[Michael Tebbe, MSc](https://www.mi.fu-berlin.de/en/inf/groups/hcc/members/researchers/tebbe.html) michael.tebbe[at]fu-berlin.de<br/>Consultation hours: Mon 11-12h [WebEx link](https://fu-berlin.webex.com/meet/michael.tebbe (email beforehand)
+[Dr. Simon David Hirsbrunner](https://www.mi.fu-berlin.de/en/inf/groups/hcc/members/postdocs/hirsbrunner.html) simon.hirsbrunner[at]fu-berlin.de<br/>Consultation hours: Mon 11-12h [WebEx link](https://fu-berlin.webex.com/meet/simon.hirsbrunner) (email beforehand)
+[Michael Tebbe, MSc](https://www.mi.fu-berlin.de/en/inf/groups/hcc/members/researchers/tebbe.html) michael.tebbe[at]fu-berlin.de<br/>Consultation hours: Mon 11-12h [WebEx link](https://fu-berlin.webex.com/meet/michael.tebbe) (email beforehand)
 
 ## Seminar introduction
 <details><summary>Click to expand!</summary>
