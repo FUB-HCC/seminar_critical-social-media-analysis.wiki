@@ -25,7 +25,7 @@ Asynchronous learning (between sessions) will be organized here on this Github R
   
   Literature:<br/>
   Uldam, Julie. „Online Civic Cultures: Debating Climate Change Activism on YouTube“. International Journal of Communication 7 (2013): 
-  1185–1204.
+  1185–1204.<br/>
   Shapiro, Matthew A., und Han Woo Park. „Climate Change and YouTube: Deliberation Potential in Post-video Discussions“. Environmental 
   Communication 12, Nr. 1 (2. Januar 2018): 115–31. https://doi.org/10.1080/17524032.2017.1289108.
 
