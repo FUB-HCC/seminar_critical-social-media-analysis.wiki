@@ -23,6 +23,9 @@ Asynchronious learning (between sessions) will be organized here on this Github 
 
 * 12.11.20  Analyzing communities, social debate and controversy on social media platforms - how and why?
 
+Literature:
+Shapiro, Matthew A., und Han Woo Park. „Climate Change and YouTube: Deliberation Potential in Post-video Discussions“. Environmental Communication 12, Nr. 1 (2. Januar 2018): 115–31. https://doi.org/10.1080/17524032.2017.1289108.
+
 * 19.11.20  Exploration and data collection - theory and tools
 
 * 26.11.20  Machine Learning (language models)
