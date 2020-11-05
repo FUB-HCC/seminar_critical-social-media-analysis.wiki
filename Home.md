@@ -14,7 +14,7 @@ While students will experiment with various tools for data extraction, visualiza
 ## Organization
 <details><summary>Click to expand!</summary>The seminar will take place digitally per _WebEx Meetings_, which you can download here: https://www.webex.com/downloads.html/<br/>
 Participants agree and act according to the following Code of Conduct: https://www.fu-berlin.de/en/universitaet/profil/studium_lehre/code-of-conduct<br/>
-Asynchronous learning (between sessions) will be organized here on this Github Repository. Please provide your Github user name to simon.hirsbrunner@fu-berlin.de and you will be added to the repository as a contributor.<br/></details> 
+Asynchronous learning (between sessions) will be organized in the issues section of this Github Repository.<br/></details> 
 
 ## Seminar plan
 <details><summary>Click to expand!</summary>-- preliminary --
@@ -40,13 +40,13 @@ _Uldam, Julie. „Online Civic Cultures: Debating Climate Change Activism on You
 
 ### 10.12.20  Qualitative Research Methods - Grounded Theory, content and discourse analysis
 
-_Literature:_
+Literature:
 Tereick, Jana. „Die ‚Klimalüge ‘auf YouTube. Eine korpusgestützte Diskursanalyse der Aushandlung subversiver Positionen in der partizipatorischen Kultur“. Online-Diskurse. Theorien und Methoden transmedialer Online-Diskursforschung, 2013, 226–257.
 
 
 ### 17.12.20  Platform practice and culture: how do people interact on specific platforms? What does our data tell us about these practices? Focus on YouTube with further look at Twitter and Telegram
 
-_Literature_
+Literature
 Burgess, Jean, Joshua Green, Henry Jenkins, und John Hartley. „YouTube : Online Video and Participatory Culture“, o. J., 186.
 
 ### 7.1.21    Seminar project pitches and collaborative brainstorming (I)
@@ -65,3 +65,7 @@ Burgess, Jean, Joshua Green, Henry Jenkins, und John Hartley. „YouTube : Onl
 
 ### 25.2.21   Open session: 
 </details>
+
+## How to pass this seminar
+<details><summary>Click to expand!</summary>
+![CourseGrading](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/images/Grading.png)
