@@ -19,42 +19,49 @@ Asynchronous learning (between sessions) will be organized here on this Github R
 ## Seminar plan
 <details><summary>Click to expand!</summary>-- preliminary --
 
-* 4.11.20   Welcome, introduction and organization
+### 4.11.20   Welcome, introduction and organization
 
-  Literature:<br/>
+Literature:<br/>
 
-* 12.11.20  Analyzing communities, social debate and controversy on social media platforms - how and why?
+
+### 12.11.20  Analyzing communities, social debate and controversy on social media platforms - how and why?
   
-  _Literature:<br/>_
-  _Uldam, Julie. „Online Civic Cultures: Debating Climate Change Activism on YouTube“. International Journal of Communication 7 (2013): _
+_Literature:<br/>_
+_Uldam, Julie. „Online Civic Cultures: Debating Climate Change Activism on YouTube“. International Journal of Communication 7 (2013): _
   _1185–1204.<br/>_
   _Shapiro, Matthew A., und Han Woo Park. „Climate Change and YouTube: Deliberation Potential in Post-video Discussions“. Environmental _
   _Communication 12, Nr. 1 (2. Januar 2018): 115–31. https://doi.org/10.1080/17524032.2017.1289108._
 
-* 19.11.20  Exploration and data collection - theory and tools
+### 19.11.20  Exploration and data collection - theory and tools
 
-* 26.11.20  Machine Learning (language models)
+### 26.11.20  Machine Learning (language models)
 
-* 3.12.20   Machine Learning (clustering and visualization) 
+### 3.12.20   Machine Learning (clustering and visualization) 
 
-* 10.12.20  Qualitative Research Methods - Grounded Theory, content and discourse analysis
+### 10.12.20  Qualitative Research Methods - Grounded Theory, content and discourse analysis
 
-* 17.12.20  Platform-specific practice: how do people interact with/on YouTube? How is this different from behavior on Twitter, Telegram, 
-     Instagram?
+_Literature:_
+Tereick, Jana. „Die ‚Klimalüge ‘auf YouTube. Eine korpusgestützte Diskursanalyse der Aushandlung subversiver Positionen in der partizipatorischen Kultur“. Online-Diskurse. Theorien und Methoden transmedialer Online-Diskursforschung, 2013, 226–257.
 
-* 7.1.21    Seminar project pitches and collaborative brainstorming (I)
 
-* 14.1.21   Seminar project pitches and collaborative brainstorming (II)
+### 17.12.20  Platform practice and culture: how do people interact on specific platforms? What does our data tell us about these practices? Focus on YouTube with further look at Twitter and Telegram
 
-* 21.1.21   Mixed methods analysis in social media analysis - opportunities and challenges
+_Literature_
+Burgess, Jean, Joshua Green, Henry Jenkins, und John Hartley. „YouTube : Online Video and Participatory Culture“, o. J., 186.
 
-* 28.1.21   FATE - Fairness, Accountability, Transparency and Ethics in social media research (I) - focus on FLOSS
+### 7.1.21    Seminar project pitches and collaborative brainstorming (I)
 
-* 4.2.21    FATE - Fairness, Accountability, Transparency and Ethics in social media research (I) - focus on open data and privacy.
+### 14.1.21   Seminar project pitches and collaborative brainstorming (II)
 
-* 11.2.21   Seminar projects - final presentations (I)
+### 21.1.21   Uncertain knowledge: robustness of science-related information in the unedited sphere of online platforms.
 
-* 18.2.21   Seminar projects - final presentations (II) and seminar feedback
+### 28.1.21   Meanings of data from the perspective of critical data studies
 
-* 25.2.21   Open session
+### 4.2.21    FATE - Fairness, Accountability, Transparency and Ethics in social media research - focus on open data and privacy.
+
+### 11.2.21   Seminar projects - final presentations (I)
+
+### 18.2.21   Seminar projects - final presentations (II) and seminar feedback
+
+### 25.2.21   Open session: 
 </details>
