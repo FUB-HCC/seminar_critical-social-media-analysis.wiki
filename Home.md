@@ -67,5 +67,4 @@ Burgess, Jean, Joshua Green, Henry Jenkins, und John Hartley. „YouTube : Onl
 </details>
 
 ## How to pass this seminar
-<details><summary>Click to expand!</summary>
 ![CourseGrading](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/images/Grading.png)
