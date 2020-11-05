@@ -59,15 +59,17 @@ Belinkov, Yonatan & Durrani, Nadir & Dalvi, Fahim & Sajjad, Hassan & Glass, Jame
 Literature:<br/> 
 Xu, D., Tian, Y. A Comprehensive Survey of Clustering Algorithms. Ann. Data. Sci. 2, 165–193 (2015). https://doi.org/10.1007/s40745-015-0040-1
 Saxena, Amit & Prasad, Mukesh & Gupta, Akshansh & Bharill, Neha & Patel, op & Tiwari, Aruna & Er, Meng & Ding, Weiping & Lin, Chin-Teng. (2017). A Review of Clustering Techniques and Developments. Neurocomputing. 267. 10.1016/j.neucom.2017.06.053. 
-### 10.12.20  Qualitative Research Methods - Grounded Theory, content and discourse analysis
 
 Sorzano, Carlos & Vargas, Javier & Montano, A.. (2014). A survey of dimensionality reduction techniques. 
 
 Molnar, Christoph. "Interpretable machine learning. A Guide for Making Black Box Models Explainable", 2019. https://christophm.github.io/interpretable-ml-book/.
 
 
+### 10.12.20  Qualitative Research Methods - Grounded Theory, content and discourse analysis
+Literature:<br/> 
 Baumer, Eric P. S., David Mimno, Shion Guha, Emily Quan, und Geri K. Gay. „Comparing Grounded Theory and Topic Modeling: Extreme Divergence or Unlikely Convergence?“ Journal of the Association for Information Science and Technology 68, Nr. 6 (Juni 2017): 1397–1410. https://doi.org/10.1002/asi.23786.<br/>
 Charmaz, Kathy. Constructing Grounded Theory: A Practical Guide through Qualitative Analysis. London; Thousand Oaks, Calif.: Sage Publications, 2006.<br/>
+
 Jones, Rodney H., Alice Chik, und Christoph A. Hafner, Hrsg. Discourse and Digital Practices: Doing Discourse Analysis in the Digital Age. London ; New York: Routledge, Taylor & Francis Group, 2015.<br/>
 Tereick, Jana. „Die ‚Klimalüge ‘auf YouTube. Eine korpusgestützte Diskursanalyse der Aushandlung subversiver Positionen in der partizipatorischen Kultur“. Online-Diskurse. Theorien und Methoden transmedialer Online-Diskursforschung, 2013, 226–257.
 
