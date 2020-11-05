@@ -24,7 +24,7 @@ Asynchronous learning (between sessions) will be organized in the issues section
 Literature:<br/>
 Agre, Philip. „Toward a critical technical practice: Lessons learned in trying to reform AI“. Social Science, Technical Systems and Cooperative Work: Beyond the Great Divide. Erlbaum, 1997.
 
-### 12.11.20  Analyzing communities, social debate and controversy on social media platforms - how and why?
+### 12.11.20  Analyzing social debate and controversy on social media platforms - how and why?
   
 Literature:<br/>
 Allgaier, Joachim. „Science and Environmental Communication on YouTube: Strategically Distorted Communications in Online Videos on Climate Change and Climate Engineering“. Frontiers in Communication 4 (2019). https://doi.org/10.3389/fcomm.2019.00036.<br/>
