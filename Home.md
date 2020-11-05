@@ -79,7 +79,7 @@ Rieder, Gernot, und Judith Simon. „Datatrust: Or, the Political Quest for Nume
 Rogers, Richard, und Sabine Niederer, eds. The Politics of Social Media Manipulation. Amsterdam University Press, 2020.
 
 
-### 28.1.21   Meanings of data from the perspective of critical data studies
+### 28.1.21   Cultural meanings of data
 
 Literature:<br/>
 Mackenzie, Adrian. „The production of prediction: What does machine learning want?“ European Journal of Cultural Studies 18, Nr. 4–5 (2015): 429–445.
@@ -88,7 +88,7 @@ Mackenzie, Adrian. „The production of prediction: What does machine learning w
 ### 4.2.21    FATE - Fairness, Accountability, Transparency and Ethics in social media research - focus on open data versus privacy
 
 Literature:<br/>
-Crawford, Kate, Mary L. Gray, und Kate Miltner. „Critiquing Big Data: Politics, Ethics, Epistemology“. International Journal of Communication 8 (2014): 10.
+Crawford, Kate, Mary L. Gray, und Kate Miltner. „Critiquing Big Data: Politics, Ethics, Epistemology“. International Journal of Communication 8 (2014): 10.<br/>
 Steinhardt, Isabel, Caroline Fischer, Maximilian Heimstädt, Simon David Hirsbrunner, Dilek İkiz-Akıncı, Lisa Kressin, Susanne Kretzer, u. a. „Das Öffnen und Teilen von Daten qualitativer Forschung: Ergebnisse eines Workshops der Forschungsgruppe ‚Digitalisierung der Wissenschaft‘ am Weizenbaum Institut in Berlin am 17. Januar 2020“. Weizenbaum Series, 2020. https://doi.org/10.34669/WI.WS/6.
 
 
