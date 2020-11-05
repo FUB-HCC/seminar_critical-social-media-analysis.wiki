@@ -40,9 +40,9 @@ Bounegru, Liliana, Jonathan Gray, Tommaso Venturini, und Michele Mauri. „A Fie
 Pfeffer, Jürgen, Katja Mayer, und Fred Morstatter. „Tampering with Twitter’s Sample API“. EPJ Data Science 7, Nr. 1 (Dezember 2018): 1–21. https://doi.org/10.1140/epjds/s13688-018-0178-0.
 
 Software:<br/>
-https://tools.digitalmethods.net/netvizz/youtube
-https://wiki.digitalmethods.net/Dmi/ToolDatabase
-https://medialab.sciencespo.fr/en/tools
+https://tools.digitalmethods.net/netvizz/youtube<br/>
+https://wiki.digitalmethods.net/Dmi/ToolDatabase<br/>
+https://medialab.sciencespo.fr/en/tools<br/>
 https://gephi.org
 
 
@@ -53,7 +53,7 @@ https://gephi.org
 ### 10.12.20  Qualitative Research Methods - Grounded Theory, content and discourse analysis
 
 Literature:<br/>
-Baumer, Eric P. S., David Mimno, Shion Guha, Emily Quan, und Geri K. Gay. „Comparing Grounded Theory and Topic Modeling: Extreme Divergence or Unlikely Convergence?“ Journal of the Association for Information Science and Technology 68, Nr. 6 (Juni 2017): 1397–1410. https://doi.org/10.1002/asi.23786.
+Baumer, Eric P. S., David Mimno, Shion Guha, Emily Quan, und Geri K. Gay. „Comparing Grounded Theory and Topic Modeling: Extreme Divergence or Unlikely Convergence?“ Journal of the Association for Information Science and Technology 68, Nr. 6 (Juni 2017): 1397–1410. https://doi.org/10.1002/asi.23786.<br/>
 Charmaz, Kathy. Constructing Grounded Theory: A Practical Guide through Qualitative Analysis. London; Thousand Oaks, Calif.: Sage Publications, 2006.<br/>
 Jones, Rodney H., Alice Chik, und Christoph A. Hafner, Hrsg. Discourse and Digital Practices: Doing Discourse Analysis in the Digital Age. London ; New York: Routledge, Taylor & Francis Group, 2015.<br/>
 Tereick, Jana. „Die ‚Klimalüge ‘auf YouTube. Eine korpusgestützte Diskursanalyse der Aushandlung subversiver Positionen in der partizipatorischen Kultur“. Online-Diskurse. Theorien und Methoden transmedialer Online-Diskursforschung, 2013, 226–257.
@@ -96,6 +96,7 @@ Steinhardt, Isabel, Caroline Fischer, Maximilian Heimstädt, Simon David Hirsbru
 ### 18.2.21   Seminar projects (II) - final presentations, discussion and seminar feedback
 
 ### 25.2.21   Counselling and writing session for seminar paper development
+<br/>
 </details>
 
 ## How to pass this seminar
