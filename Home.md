@@ -17,22 +17,34 @@ Participants agree and act according to the following Code of Conduct: https://w
 Asynchronous learning (between sessions) will be organized in the issues section of this Github Repository.<br/></details> 
 
 ## Seminar plan
-<details><summary>Click to expand!</summary>-- preliminary --
+<details><summary>Click to expand!</summary>
 
 ### 4.11.20   Welcome, introduction and organization
 
 Literature:<br/>
-
+Agre, Philip. „Toward a critical technical practice: Lessons learned in trying to reform AI“. Social Science, Technical Systems and Cooperative Work: Beyond the Great Divide. Erlbaum, 1997.
 
 ### 12.11.20  Analyzing communities, social debate and controversy on social media platforms - how and why?
   
-_Literature:<br/>_
-_Uldam, Julie. „Online Civic Cultures: Debating Climate Change Activism on YouTube“. International Journal of Communication 7 (2013): _
-  _1185–1204.<br/>_
-  _Shapiro, Matthew A., und Han Woo Park. „Climate Change and YouTube: Deliberation Potential in Post-video Discussions“. Environmental _
-  _Communication 12, Nr. 1 (2. Januar 2018): 115–31. https://doi.org/10.1080/17524032.2017.1289108._
+Literature:<br/>
+Allgaier, Joachim. „Science and Environmental Communication on YouTube: Strategically Distorted Communications in Online Videos on Climate Change and Climate Engineering“. Frontiers in Communication 4 (2019). https://doi.org/10.3389/fcomm.2019.00036.<br/>
+Shapiro, Matthew A., und Han Woo Park. „Climate Change and YouTube: Deliberation Potential in Post-video Discussions“. Environmental Communication 12, Nr. 1 (2. Januar 2018): 115–31. https://doi.org/10.1080/17524032.2017.1289108.<br/>
+Uldam, Julie. „Online Civic Cultures: Debating Climate Change Activism on YouTube“. International Journal of Communication 7 (2013): 1185–1204.<br/>
+Tingley, Dustin, und Gernot Wagner. „Solar Geoengineering and the Chemtrails Conspiracy on Social Media“. Palgrave Communications 3, Nr. 1 (31. Oktober 2017): 1–7. https://doi.org/10.1057/s41599-017-0014-3.
 
 ### 19.11.20  Exploration and data collection - theory and tools
+
+Literature:<br/>
+Rogers, Richard. „Digital Methods for Web Research“. In Emerging Trends in the Social and Behavioral Sciences: An Interdisciplinary, Searchable, and Linkable Resource, herausgegeben von Robert A Scott, und Stephen M Kosslyn, 2015.<br/>
+Bounegru, Liliana, Jonathan Gray, Tommaso Venturini, und Michele Mauri. „A Field Guide to ‚Fake News‘ and Other Information Disorders“. SSRN Electronic Journal, 2018. https://doi.org/10.2139/ssrn.3097666.<br/>
+Pfeffer, Jürgen, Katja Mayer, und Fred Morstatter. „Tampering with Twitter’s Sample API“. EPJ Data Science 7, Nr. 1 (Dezember 2018): 1–21. https://doi.org/10.1140/epjds/s13688-018-0178-0.
+
+Software:<br/>
+https://tools.digitalmethods.net/netvizz/youtube
+https://wiki.digitalmethods.net/Dmi/ToolDatabase
+https://medialab.sciencespo.fr/en/tools
+https://gephi.org
+
 
 ### 26.11.20  Machine Learning (language models)
 
@@ -40,30 +52,50 @@ _Uldam, Julie. „Online Civic Cultures: Debating Climate Change Activism on You
 
 ### 10.12.20  Qualitative Research Methods - Grounded Theory, content and discourse analysis
 
-Literature:
+Literature:<br/>
+Baumer, Eric P. S., David Mimno, Shion Guha, Emily Quan, und Geri K. Gay. „Comparing Grounded Theory and Topic Modeling: Extreme Divergence or Unlikely Convergence?“ Journal of the Association for Information Science and Technology 68, Nr. 6 (Juni 2017): 1397–1410. https://doi.org/10.1002/asi.23786.
+Charmaz, Kathy. Constructing Grounded Theory: A Practical Guide through Qualitative Analysis. London; Thousand Oaks, Calif.: Sage Publications, 2006.<br/>
+Jones, Rodney H., Alice Chik, und Christoph A. Hafner, Hrsg. Discourse and Digital Practices: Doing Discourse Analysis in the Digital Age. London ; New York: Routledge, Taylor & Francis Group, 2015.<br/>
 Tereick, Jana. „Die ‚Klimalüge ‘auf YouTube. Eine korpusgestützte Diskursanalyse der Aushandlung subversiver Positionen in der partizipatorischen Kultur“. Online-Diskurse. Theorien und Methoden transmedialer Online-Diskursforschung, 2013, 226–257.
+
 
 
 ### 17.12.20  Platform practice and culture: how do people interact on specific platforms? What does our data tell us about these practices? Focus on YouTube with further look at Twitter and Telegram
 
-Literature
-Burgess, Jean, Joshua Green, Henry Jenkins, und John Hartley. „YouTube : Online Video and Participatory Culture“, o. J., 186.
+Literature:<br/>
+Rieder, Bernhard, Ariadna Matamoros-Fernández, und Òscar Coromina. „From ranking algorithms to ‘ranking cultures’: Investigating the modulation of visibility in YouTube search results“. Convergence 24, Nr. 1 (1. Februar 2018): 50–68. https://doi.org/10.1177/1354856517736982.<br/>
+Burgess, Jean, Joshua Green, Henry Jenkins, und John Hartley. „YouTube : Online Video and Participatory Culture“, 2009, 186.
 
 ### 7.1.21    Seminar project pitches and collaborative brainstorming (I)
 
 ### 14.1.21   Seminar project pitches and collaborative brainstorming (II)
 
-### 21.1.21   Uncertain knowledge: robustness of science-related information in the unedited sphere of online platforms.
+### 21.1.21   Uncertain knowledge: robustness of science-related information in the unedited public sphere of online platforms.
+
+Literature:<br/>
+Bimber, Bruce, und Homero Gil de Zúñiga. „The Unedited Public Sphere“. New Media & Society 22, Nr. 4 (1. April 2020): 700–715. https://doi.org/10.1177/1461444819893980.<br/>
+Sundar, S Shyam. „The MAIN Model: A Heuristic Approach to Understanding Technology Effects on Credibility“. Digital Media, 2008, 28.<br/>
+Rieder, Gernot, und Judith Simon. „Datatrust: Or, the Political Quest for Numerical Evidence and the Epistemologies of Big Data“. Big Data & Society 3, Nr. 1 (1. Juni 2016): 2053951716649398. https://doi.org/10.1177/2053951716649398.<br/>
+Rogers, Richard, und Sabine Niederer, eds. The Politics of Social Media Manipulation. Amsterdam University Press, 2020.
+
 
 ### 28.1.21   Meanings of data from the perspective of critical data studies
 
-### 4.2.21    FATE - Fairness, Accountability, Transparency and Ethics in social media research - focus on open data and privacy.
+Literature:<br/>
+Mackenzie, Adrian. „The production of prediction: What does machine learning want?“ European Journal of Cultural Studies 18, Nr. 4–5 (2015): 429–445.
 
-### 11.2.21   Seminar projects - final presentations (I)
 
-### 18.2.21   Seminar projects - final presentations (II) and seminar feedback
+### 4.2.21    FATE - Fairness, Accountability, Transparency and Ethics in social media research - focus on open data versus privacy
 
-### 25.2.21   Open session: 
+Literature:<br/>
+Steinhardt, Isabel, Caroline Fischer, Maximilian Heimstädt, Simon David Hirsbrunner, Dilek İkiz-Akıncı, Lisa Kressin, Susanne Kretzer, u. a. „Das Öffnen und Teilen von Daten qualitativer Forschung: Ergebnisse eines Workshops der Forschungsgruppe ‚Digitalisierung der Wissenschaft‘ am Weizenbaum Institut in Berlin am 17. Januar 2020“. Weizenbaum Series, 2020. https://doi.org/10.34669/WI.WS/6.
+
+
+### 11.2.21   Seminar projects (I) - final presentations and discussion 
+
+### 18.2.21   Seminar projects (II) - final presentations, discussion and seminar feedback
+
+### 25.2.21   Counselling and writing session for seminar paper development
 </details>
 
 ## How to pass this seminar
