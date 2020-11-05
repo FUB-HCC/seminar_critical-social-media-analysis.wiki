@@ -21,13 +21,15 @@ Asynchronous learning (between sessions) will be organized here on this Github R
 
 * 4.11.20   Welcome, introduction and organization
 
+  Literature:<br/>
+
 * 12.11.20  Analyzing communities, social debate and controversy on social media platforms - how and why?
   
-  Literature:<br/>
-  Uldam, Julie. „Online Civic Cultures: Debating Climate Change Activism on YouTube“. International Journal of Communication 7 (2013): 
-  1185–1204.<br/>
-  Shapiro, Matthew A., und Han Woo Park. „Climate Change and YouTube: Deliberation Potential in Post-video Discussions“. Environmental 
-  Communication 12, Nr. 1 (2. Januar 2018): 115–31. https://doi.org/10.1080/17524032.2017.1289108.
+  _Literature:<br/>_
+  _Uldam, Julie. „Online Civic Cultures: Debating Climate Change Activism on YouTube“. International Journal of Communication 7 (2013): _
+  _1185–1204.<br/>_
+  _Shapiro, Matthew A., und Han Woo Park. „Climate Change and YouTube: Deliberation Potential in Post-video Discussions“. Environmental _
+  _Communication 12, Nr. 1 (2. Januar 2018): 115–31. https://doi.org/10.1080/17524032.2017.1289108._
 
 * 19.11.20  Exploration and data collection - theory and tools
 
