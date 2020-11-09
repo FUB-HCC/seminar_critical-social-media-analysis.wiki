@@ -27,6 +27,7 @@ Agre, Philip. „Toward a critical technical practice: Lessons learned in trying
 ### 12.11.20  Analyzing social debate and controversy on social media platforms - how and why?
   
 Literature:<br/>
+Marres, Noortje, und David Moats. „Mapping Controversies with Social Media: The Case for Symmetry“. Social Media + Society 1, Nr. 2 (1. Juli 2015): 2056305115604176. https://doi.org/10.1177/2056305115604176.<br/>
 Tereick, Jana. „Die ‚Klimalüge ‘auf YouTube. Eine korpusgestützte Diskursanalyse der Aushandlung subversiver Positionen in der partizipatorischen Kultur“. Online-Diskurse. Theorien und Methoden transmedialer Online-Diskursforschung, 2013, 226–257.<br/>
 Allgaier, Joachim. „Science and Environmental Communication on YouTube: Strategically Distorted Communications in Online Videos on Climate Change and Climate Engineering“. Frontiers in Communication 4 (2019). https://doi.org/10.3389/fcomm.2019.00036.<br/>
 Shapiro, Matthew A., und Han Woo Park. „Climate Change and YouTube: Deliberation Potential in Post-video Discussions“. Environmental Communication 12, Nr. 1 (2. Januar 2018): 115–31. https://doi.org/10.1080/17524032.2017.1289108.<br/>
