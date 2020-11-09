@@ -27,6 +27,7 @@ Agre, Philip. „Toward a critical technical practice: Lessons learned in trying
 ### 12.11.20  Analyzing social debate and controversy on social media platforms - how and why?
   
 Literature:<br/>
+Tereick, Jana. „Die ‚Klimalüge ‘auf YouTube. Eine korpusgestützte Diskursanalyse der Aushandlung subversiver Positionen in der partizipatorischen Kultur“. Online-Diskurse. Theorien und Methoden transmedialer Online-Diskursforschung, 2013, 226–257.<br/>
 Allgaier, Joachim. „Science and Environmental Communication on YouTube: Strategically Distorted Communications in Online Videos on Climate Change and Climate Engineering“. Frontiers in Communication 4 (2019). https://doi.org/10.3389/fcomm.2019.00036.<br/>
 Shapiro, Matthew A., und Han Woo Park. „Climate Change and YouTube: Deliberation Potential in Post-video Discussions“. Environmental Communication 12, Nr. 1 (2. Januar 2018): 115–31. https://doi.org/10.1080/17524032.2017.1289108.<br/>
 Uldam, Julie. „Online Civic Cultures: Debating Climate Change Activism on YouTube“. International Journal of Communication 7 (2013): 1185–1204.<br/>
@@ -65,13 +66,12 @@ Sorzano, Carlos & Vargas, Javier & Montano, A.. (2014). A survey of dimensionali
 Molnar, Christoph. "Interpretable machine learning. A Guide for Making Black Box Models Explainable", 2019. https://christophm.github.io/interpretable-ml-book/.
 
 
-### 10.12.20  Qualitative Research Methods - Grounded Theory, content and discourse analysis
+### 10.12.20  Qualitative Research Methods - Grounded Theory, discourse and practice analysis
 Literature:<br/> 
 Baumer, Eric P. S., David Mimno, Shion Guha, Emily Quan, und Geri K. Gay. „Comparing Grounded Theory and Topic Modeling: Extreme Divergence or Unlikely Convergence?“ Journal of the Association for Information Science and Technology 68, Nr. 6 (Juni 2017): 1397–1410. https://doi.org/10.1002/asi.23786.<br/>
 Charmaz, Kathy. Constructing Grounded Theory: A Practical Guide through Qualitative Analysis. London; Thousand Oaks, Calif.: Sage Publications, 2006.<br/>
 
 Jones, Rodney H., Alice Chik, und Christoph A. Hafner, Hrsg. Discourse and Digital Practices: Doing Discourse Analysis in the Digital Age. London ; New York: Routledge, Taylor & Francis Group, 2015.<br/>
-Tereick, Jana. „Die ‚Klimalüge ‘auf YouTube. Eine korpusgestützte Diskursanalyse der Aushandlung subversiver Positionen in der partizipatorischen Kultur“. Online-Diskurse. Theorien und Methoden transmedialer Online-Diskursforschung, 2013, 226–257.
 
 
 
