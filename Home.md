@@ -20,13 +20,13 @@ Asynchronous learning (between sessions) will be organized in the issues section
 <details><summary>Click to expand!</summary>
 
 ### 4.11.20   Welcome, introduction and organization
-[Slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/1_session_CSMA_Seminar.pdf)<br/>
+[Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/1_session_CSMA_Seminar.pdf)<br/>
 Literature:<br/>
 Agre, Philip. „Toward a critical technical practice: Lessons learned in trying to reform AI“. Social Science, Technical Systems and Cooperative Work: Beyond the Great Divide. Erlbaum, 1997.
 
 
 ### 12.11.20  Analyzing social debate and controversy on social media platforms - how and why?
-[Slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/2_session_CSMA_Seminar.pdf)<br/>
+[Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/2_session_CSMA_Seminar.pdf)<br/>
 Literature:<br/>
 Marres, Noortje, und David Moats. „Mapping Controversies with Social Media: The Case for Symmetry“. Social Media + Society 1, Nr. 2 (1. Juli 2015): 2056305115604176. https://doi.org/10.1177/2056305115604176.<br/>
 Tereick, Jana. „Die ‚Klimalüge ‘auf YouTube. Eine korpusgestützte Diskursanalyse der Aushandlung subversiver Positionen in der partizipatorischen Kultur“. Online-Diskurse. Theorien und Methoden transmedialer Online-Diskursforschung, 2013, 226–257.<br/>
