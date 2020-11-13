@@ -8,26 +8,21 @@ MA Seminar for computer scientists in the WiSe 2020/21 (2SWS), taking place week
 <details><summary>Click to expand!</summary>
 
 People are gathering in social media platforms in order to connect, represent, debate and purchase. Accordingly, data sourced from these platforms can and is widely used to create knowledge on contemporary social interaction, practice and culture. In this seminar, students are introduced to critical approaches to social media analysis using and experimenting with various methods emanating from qualitative social sciences and data sciences.
-The thematic focus of analysis lies on the characterization and evaluation of debates concerning scientific issues including the climate crisis, COVID-19 and associated conspiracy theories on YouTube and Twitter. Throughout the course of the seminar, experts from these scientific domains will be invited to suggest and discuss possible entry points and topics to be further investigated by the students.
+The thematic focus of analysis lies on the characterization and evaluation of controversy in online debates concerning the issue of climate change with a focus on post-video discussions on YouTube.<br/>
 While students will experiment with various tools for data extraction, visualization and analysis, the main objective of the seminar is to enable a critical evaluation of methods and their contribution to knowledge creation concerning digitally-mediated social interaction. This includes the entanglement of approaches such as Grounded Theory (qualitative coding), digital ethnography and machine learning. In particular, data science methods promise new investigative opportunities and a scalability to larger datasets, which are common in the analysis of social media data. Students will learn how to make data science methods productive, while at the same time grounding their investigation in empirically-observable social practice by use of qualitative methods. To do so, students will be introduced to human-centered research approaches pushed forward by the HCC Research Group at FU.</details>
-
-## Organization
-<details><summary>Click to expand!</summary>The seminar will take place digitally per _WebEx Meetings_, which you can download here: https://www.webex.com/downloads.html/<br/>
-Participants agree and act according to the following Code of Conduct: https://www.fu-berlin.de/en/universitaet/profil/studium_lehre/code-of-conduct<br/>
-Asynchronous learning (between sessions) will be organized in the issues section of this Github Repository.<br/></details> 
 
 ## Seminar plan
 <details><summary>Click to expand!</summary>
 
 ### 4.11.20   Welcome, introduction and organization
 [Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/1_session_CSMA_Seminar.pdf)<br/>
-Literature:<br/>
+<br/>Literature:<br/>
 Agre, Philip. „Toward a critical technical practice: Lessons learned in trying to reform AI“. Social Science, Technical Systems and Cooperative Work: Beyond the Great Divide. Erlbaum, 1997.
 
 
 ### 12.11.20  Analyzing social debate and controversy on social media platforms - how and why?
 [Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/2_session_CSMA_Seminar.pdf)<br/>
-Literature:<br/>
+<br/>Literature:<br/>
 Marres, Noortje, und David Moats. „Mapping Controversies with Social Media: The Case for Symmetry“. Social Media + Society 1, Nr. 2 (1. Juli 2015): 2056305115604176. https://doi.org/10.1177/2056305115604176.<br/>
 Tereick, Jana. „Die ‚Klimalüge ‘auf YouTube. Eine korpusgestützte Diskursanalyse der Aushandlung subversiver Positionen in der partizipatorischen Kultur“. Online-Diskurse. Theorien und Methoden transmedialer Online-Diskursforschung, 2013, 226–257.<br/>
 Allgaier, Joachim. „Science and Environmental Communication on YouTube: Strategically Distorted Communications in Online Videos on Climate Change and Climate Engineering“. Frontiers in Communication 4 (2019). https://doi.org/10.3389/fcomm.2019.00036.<br/>
@@ -116,6 +111,11 @@ Steinhardt, Isabel, Caroline Fischer, Maximilian Heimstädt, Simon David Hirsbru
 ### 25.2.21   Counselling and writing session for seminar paper development
 <br/>
 </details>
+
+## Organization
+<details><summary>Click to expand!</summary>The seminar will take place digitally per _WebEx Meetings_, which you can download here: https://www.webex.com/downloads.html/<br/>
+Participants agree and act according to the following Code of Conduct: https://www.fu-berlin.de/en/universitaet/profil/studium_lehre/code-of-conduct<br/>
+Asynchronous learning (between sessions) will be organized in the issues section of this Github Repository.<br/></details> 
 
 ## How to pass this seminar
 ![CourseGrading](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/images/Grading.png)
