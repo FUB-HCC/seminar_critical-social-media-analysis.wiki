@@ -20,26 +20,26 @@ While students will experiment with various tools for data extraction, visualiza
 Agre, Philip. „Toward a critical technical practice: Lessons learned in trying to reform AI“. Social Science, Technical Systems and Cooperative Work: Beyond the Great Divide. Erlbaum, 1997.
 
 
-### 12.11.20  Analyzing social debate and controversy on social media platforms - how and why?
+### 12.11.20  Analyzing social debate, practice and controversy on social media platforms
 [Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/2_session_CSMA_Seminar.pdf)<br/>
-<br/>Literature:<br/>
-_Primary_<br/>
+<br/>**Literature**<br/>
+<br/>_Primary_<br/>
 Marres, Noortje, und David Moats. „Mapping Controversies with Social Media: The Case for Symmetry“. Social Media + Society 1, Nr. 2 (1. Juli 2015): 2056305115604176. https://doi.org/10.1177/2056305115604176.<br/>
 Pentzold, Christian. „Conceptualizing the Doings and Sayings of Media Practices: Expressive Performance, Communicative Understanding, and Epistemic Discourse“, 2020, 21.<br/>
-_Additional_<br/>Tereick, Jana. „Die ‚Klimalüge ‘auf YouTube. Eine korpusgestützte Diskursanalyse der Aushandlung subversiver Positionen in der partizipatorischen Kultur“. Online-Diskurse. Theorien und Methoden transmedialer Online-Diskursforschung, 2013, 226–257.<br/>
+<br/>_Additional_<br/>Tereick, Jana. „Die ‚Klimalüge ‘auf YouTube. Eine korpusgestützte Diskursanalyse der Aushandlung subversiver Positionen in der partizipatorischen Kultur“. Online-Diskurse. Theorien und Methoden transmedialer Online-Diskursforschung, 2013, 226–257.<br/>
 Allgaier, Joachim. „Science and Environmental Communication on YouTube: Strategically Distorted Communications in Online Videos on Climate Change and Climate Engineering“. Frontiers in Communication 4 (2019). https://doi.org/10.3389/fcomm.2019.00036.<br/>
 Shapiro, Matthew A., und Han Woo Park. „Climate Change and YouTube: Deliberation Potential in Post-video Discussions“. Environmental Communication 12, Nr. 1 (2. Januar 2018): 115–31. https://doi.org/10.1080/17524032.2017.1289108.<br/>
 Uldam, Julie. „Online Civic Cultures: Debating Climate Change Activism on YouTube“. International Journal of Communication 7 (2013): 1185–1204.<br/>
 Tingley, Dustin, und Gernot Wagner. „Solar Geoengineering and the Chemtrails Conspiracy on Social Media“. Palgrave Communications 3, Nr. 1 (31. Oktober 2017): 1–7. https://doi.org/10.1057/s41599-017-0014-3.
 
-### 19.11.20  Exploration and data collection - theory and tools
+### 19.11.20  Data collection 
 
-Literature:<br/>
+**Literature**<br/>
 Rogers, Richard. „Digital Methods for Web Research“. In Emerging Trends in the Social and Behavioral Sciences: An Interdisciplinary, Searchable, and Linkable Resource, herausgegeben von Robert A Scott, und Stephen M Kosslyn, 2015.<br/>
 Bounegru, Liliana, Jonathan Gray, Tommaso Venturini, und Michele Mauri. „A Field Guide to ‚Fake News‘ and Other Information Disorders“. SSRN Electronic Journal, 2018. https://doi.org/10.2139/ssrn.3097666.<br/>
 Pfeffer, Jürgen, Katja Mayer, und Fred Morstatter. „Tampering with Twitter’s Sample API“. EPJ Data Science 7, Nr. 1 (Dezember 2018): 1–21. https://doi.org/10.1140/epjds/s13688-018-0178-0.
 
-Software:<br/>
+**Software**<br/>
 https://tools.digitalmethods.net/netvizz/youtube<br/>
 https://wiki.digitalmethods.net/Dmi/ToolDatabase<br/>
 https://medialab.sciencespo.fr/en/tools<br/>
