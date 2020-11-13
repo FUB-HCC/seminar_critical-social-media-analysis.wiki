@@ -20,9 +20,10 @@ Asynchronous learning (between sessions) will be organized in the issues section
 <details><summary>Click to expand!</summary>
 
 ### 4.11.20   Welcome, introduction and organization
-
+[Presentation](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/1_session_CSMA_Seminar.pdf)
 Literature:<br/>
 Agre, Philip. „Toward a critical technical practice: Lessons learned in trying to reform AI“. Social Science, Technical Systems and Cooperative Work: Beyond the Great Divide. Erlbaum, 1997.
+
 
 ### 12.11.20  Analyzing social debate and controversy on social media platforms - how and why?
   
