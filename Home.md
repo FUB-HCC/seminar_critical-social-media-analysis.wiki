@@ -12,7 +12,6 @@ The thematic focus of analysis lies on the characterization and evaluation of co
 While students will experiment with various tools for data extraction, visualization and analysis, the main objective of the seminar is to enable a critical evaluation of methods and their contribution to knowledge creation concerning digitally-mediated social interaction. This includes the entanglement of approaches such as Grounded Theory (qualitative coding), digital ethnography and machine learning. In particular, data science methods promise new investigative opportunities and a scalability to larger datasets, which are common in the analysis of social media data. Students will learn how to make data science methods productive, while at the same time grounding their investigation in empirically-observable social practice by use of qualitative methods. To do so, students will be introduced to human-centered research approaches pushed forward by the HCC Research Group at FU.</details>
 
 ## Seminar plan
-<details><summary>Click to expand!</summary>
 
 ### 4.11.20   Welcome, introduction and organization
 [Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/1_session_CSMA_Seminar.pdf)<br/>
@@ -110,9 +109,9 @@ Steinhardt, Isabel, Caroline Fischer, Maximilian Heimstädt, Simon David Hirsbru
 
 ### 18.2.21   Seminar projects (II) - final presentations, discussion and seminar feedback
 
-### 25.2.21   Counselling and writing session for seminar paper development
+### 25.2.21   Counseling and writing session for seminar paper development
 <br/>
-</details>
+
 
 ## Organization
 <details><summary>Click to expand!</summary>The seminar will take place digitally per _WebEx Meetings_, which you can download here: https://www.webex.com/downloads.html/<br/>
@@ -120,4 +119,4 @@ Participants agree and act according to the following Code of Conduct: https://w
 Asynchronous learning (between sessions) will be organized in the issues section of this Github Repository.<br/></details> 
 
 ## How to pass this seminar
-![CourseGrading](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/images/Grading.png)
+<details><summary>Click to expand!</summary>![CourseGrading](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/images/Grading.png)</details>
