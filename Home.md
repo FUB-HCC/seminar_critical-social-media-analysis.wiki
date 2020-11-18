@@ -36,10 +36,10 @@ Tingley, Dustin, und Gernot Wagner. „Solar Geoengineering and the Chemtrails C
 **Literature**<br/>
 <br/>_Primary_<br/>
 Association of Internet Researchers. „Internet Research: Ethical Guidelines 3.0“, 6. Oktober 2019. https://aoir.org/reports/ethics3.pdf<br/>
-Pfeffer, Jürgen, Katja Mayer, und Fred Morstatter. „Tampering with Twitter’s Sample API“. EPJ Data Science 7, Nr. 1 (Dezember 2018): 1–21. https://doi.org/10.1140/epjds/s13688-018-0178-0.<br/><br/>
-<br/>_Primary_<br/>
-Rogers, Richard. „Digital Methods for Web Research“. In Emerging Trends in the Social and Behavioral Sciences: An Interdisciplinary, Searchable, and Linkable Resource, herausgegeben von Robert A Scott, und Stephen M Kosslyn, 2015.<br/>
+Pfeffer, Jürgen, Katja Mayer, und Fred Morstatter. „Tampering with Twitter’s Sample API“. EPJ Data Science 7, Nr. 1 (Dezember 2018): 1–21. https://doi.org/10.1140/epjds/s13688-018-0178-0.<br/>
+<br/>_Additional_<br/>
 Bounegru, Liliana, Jonathan Gray, Tommaso Venturini, und Michele Mauri. „A Field Guide to ‚Fake News‘ and Other Information Disorders“. SSRN Electronic Journal, 2018. https://doi.org/10.2139/ssrn.3097666.<br/>
+Rogers, Richard. „Digital Methods for Web Research“. In Emerging Trends in the Social and Behavioral Sciences: An Interdisciplinary, Searchable, and Linkable Resource, herausgegeben von Robert A Scott, und Stephen M Kosslyn, 2015.<br/>
 
 
 **Software**<br/>
