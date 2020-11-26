@@ -32,9 +32,9 @@ Uldam, Julie. „Online Civic Cultures: Debating Climate Change Activism on YouT
 Tingley, Dustin, und Gernot Wagner. „Solar Geoengineering and the Chemtrails Conspiracy on Social Media“. Palgrave Communications 3, Nr. 1 (31. Oktober 2017): 1–7. https://doi.org/10.1057/s41599-017-0014-3.
 
 ### 19.11.20  Data collection 
-
-**Literature**<br/>
 [Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/3_session_CSMA_Seminar.pdf)<br/>
+**Literature**<br/>
+
 <br/>_Primary_<br/>
 Association of Internet Researchers. „Internet Research: Ethical Guidelines 3.0“, 6. Oktober 2019. https://aoir.org/reports/ethics3.pdf<br/>
 Pfeffer, Jürgen, Katja Mayer, und Fred Morstatter. „Tampering with Twitter’s Sample API“. EPJ Data Science 7, Nr. 1 (Dezember 2018): 1–21. https://doi.org/10.1140/epjds/s13688-018-0178-0.<br/>
