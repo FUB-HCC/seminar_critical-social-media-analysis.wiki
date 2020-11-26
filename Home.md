@@ -32,7 +32,7 @@ Uldam, Julie. „Online Civic Cultures: Debating Climate Change Activism on YouT
 Tingley, Dustin, und Gernot Wagner. „Solar Geoengineering and the Chemtrails Conspiracy on Social Media“. Palgrave Communications 3, Nr. 1 (31. Oktober 2017): 1–7. https://doi.org/10.1057/s41599-017-0014-3.
 
 ### 19.11.20  Data collection 
-[Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/3_session_CSMA_Seminar.pdf)<br/>
+[Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/3_session_CSMA_Seminar.pdf)<br/><br/>
 **Literature**<br/>
 
 <br/>_Primary_<br/>
