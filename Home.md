@@ -50,7 +50,8 @@ https://medialab.sciencespo.fr/en/tools<br/>
 https://gephi.org
 
 
-### 26.11.20  Machine Learning (language models)
+### 26.11.20  Language Models
+[Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/4_session_CSMA_Seminar.pdf)
 Literature:<br/>
 Cer, Daniel Matthew, Yinfei Yang, Sheng-yi Kong, Nan Hua, Nicole Limtiaco, Rhomni St. John, Noah Constant, Mario Guajardo-Cespedes, Steve Yuan, C. Tar, Yun-Hsuan Sung, B. Strope and R. Kurzweil. “Universal Sentence Encoder.” ArXiv abs/1803.11175 (2018): n. pag.
 
