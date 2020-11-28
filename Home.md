@@ -76,7 +76,6 @@ Baumer, Eric P. S., Drew Siedel, Lena McDonnell, Jiayun Zhong, Patricia Sittikul
 _Additional_<br/> 
 Baumer, Eric P. S., David Mimno, Shion Guha, Emily Quan, und Geri K. Gay. „Comparing Grounded Theory and Topic Modeling: Extreme Divergence or Unlikely Convergence?“ Journal of the Association for Information Science and Technology 68, Nr. 6 (Juni 2017): 1397–1410. https://doi.org/10.1002/asi.23786.<br/>
 Jones, Rodney H., Alice Chik, und Christoph A. Hafner, Hrsg. Discourse and Digital Practices: Doing Discourse Analysis in the Digital Age. London ; New York: Routledge, Taylor & Francis Group, 2015.<br/>
-Chen, Nan-Chen, Margaret Drouhard, Rafal Kocielnik, Jina Suh, und Cecilia R Aragon. „Using Machine Learning to Support Qualitative Coding in Social Science: Shifting The Focus to Ambiguity“. ACM Transactions on Interactive Intelligent Systems 9, Nr. 4 (2018): 21.<br/>
 
 
 ### 17.12.20  How setting matters: platform practices and culture (the case of YouTube) 
@@ -102,17 +101,16 @@ Rogers, Richard, und Sabine Niederer, eds. The Politics of Social Media Manipula
 
 ### 28.1.21   Conspiracy narratives on YouTube: the case of climate engineering and chemtrails on YouTube
 
-Literature:<br/>
+**Literature**<br/>
 Allgaier, Joachim. „Science and Environmental Communication on YouTube: Strategically Distorted Communications in Online Videos on Climate Change and Climate Engineering“. Frontiers in Communication 4 (2019). https://doi.org/10.3389/fcomm.2019.00036.<br/>
 Phadke, Shruti, Mattia Samory, und Tanushree Mitra. „What Makes People Join Conspiracy Communities?: Role of Social Factors in Conspiracy Engagement“, 9. September 2020. https://arxiv.org/abs/2009.04527v2.<br/>
 Tingley, Dustin, und Gernot Wagner. „Solar Geoengineering and the Chemtrails Conspiracy on Social Media“. Palgrave Communications 3, Nr. 1 (31. Oktober 2017): 1–7. https://doi.org/10.1057/s41599-017-0014-3.<br/>
 
 
-### 4.2.21    FATE - Fairness, Accountability, Transparency and Ethics in social media research - focus on open data versus privacy
+### 4.2.21    Tone and ambiguity in social media debate: a challenge for machine learning?
 
-Literature:<br/>
-Crawford, Kate, Mary L. Gray, und Kate Miltner. „Critiquing Big Data: Politics, Ethics, Epistemology“. International Journal of Communication 8 (2014): 10.<br/>
-Steinhardt, Isabel, Caroline Fischer, Maximilian Heimstädt, Simon David Hirsbrunner, Dilek İkiz-Akıncı, Lisa Kressin, Susanne Kretzer, u. a. „Das Öffnen und Teilen von Daten qualitativer Forschung: Ergebnisse eines Workshops der Forschungsgruppe ‚Digitalisierung der Wissenschaft‘ am Weizenbaum Institut in Berlin am 17. Januar 2020“. Weizenbaum Series, 2020. https://doi.org/10.34669/WI.WS/6.
+**Literature**<br/>
+Chen, Nan-Chen, Margaret Drouhard, Rafal Kocielnik, Jina Suh, und Cecilia R Aragon. „Using Machine Learning to Support Qualitative Coding in Social Science: Shifting The Focus to Ambiguity“. ACM Transactions on Interactive Intelligent Systems 9, Nr. 4 (2018): 21.<br/>
 
 
 ### 11.2.21   Seminar projects (I) - final presentations and discussion 
