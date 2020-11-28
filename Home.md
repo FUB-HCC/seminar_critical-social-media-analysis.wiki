@@ -25,9 +25,7 @@ Agre, Philip. „Toward a critical technical practice: Lessons learned in trying
 <br/>_Primary_<br/>
 Marres, Noortje, und David Moats. „Mapping Controversies with Social Media: The Case for Symmetry“. Social Media + Society 1, Nr. 2 (1. Juli 2015): 2056305115604176. https://doi.org/10.1177/2056305115604176.<br/>
 Pentzold, Christian. „Conceptualizing the Doings and Sayings of Media Practices: Expressive Performance, Communicative Understanding, and Epistemic Discourse“, 2020, 21.<br/>
-<br/>_Additional_<br/>Tereick, Jana. „Die ‚Klimalüge ‘auf YouTube. Eine korpusgestützte Diskursanalyse der Aushandlung subversiver Positionen in der partizipatorischen Kultur“. Online-Diskurse. Theorien und Methoden transmedialer Online-Diskursforschung, 2013, 226–257.<br/>
-Shapiro, Matthew A., und Han Woo Park. „Climate Change and YouTube: Deliberation Potential in Post-video Discussions“. Environmental Communication 12, Nr. 1 (2. Januar 2018): 115–31. https://doi.org/10.1080/17524032.2017.1289108.<br/>
-Uldam, Julie. „Online Civic Cultures: Debating Climate Change Activism on YouTube“. International Journal of Communication 7 (2013): 1185–1204.<br/>
+
 
 ### 19.11.20  Data collection 
 [Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/3_session_CSMA_Seminar.pdf)<br/><br/>
@@ -73,16 +71,18 @@ Molnar, Christoph. "Interpretable machine learning. A Guide for Making Black Box
 _Primary_<br/> 
 Baumer, Eric P. S., Drew Siedel, Lena McDonnell, Jiayun Zhong, Patricia Sittikul, und Micki McGee. „Topicalizer: reframing core concepts in machine learning visualization by co-designing for interpretivist scholarship“. Human–Computer Interaction 35, Nr. 5–6 (1. November 2020): 452–80. https://doi.org/10.1080/07370024.2020.1734460.<br/> 
 
-_Additional_<br/> 
+_Additional_<br/>
 Baumer, Eric P. S., David Mimno, Shion Guha, Emily Quan, und Geri K. Gay. „Comparing Grounded Theory and Topic Modeling: Extreme Divergence or Unlikely Convergence?“ Journal of the Association for Information Science and Technology 68, Nr. 6 (Juni 2017): 1397–1410. https://doi.org/10.1002/asi.23786.<br/>
 Jones, Rodney H., Alice Chik, und Christoph A. Hafner, Hrsg. Discourse and Digital Practices: Doing Discourse Analysis in the Digital Age. London ; New York: Routledge, Taylor & Francis Group, 2015.<br/>
 
 
-### 17.12.20  How setting matters: platform practices and culture (the case of YouTube) 
+### 17.12.20  Political engagement around climate change on YouTube 
 
 **Literature**<br/>
-Rieder, Bernhard, Ariadna Matamoros-Fernández, und Òscar Coromina. „From ranking algorithms to ‘ranking cultures’: Investigating the modulation of visibility in YouTube search results“. Convergence 24, Nr. 1 (1. Februar 2018): 50–68. https://doi.org/10.1177/1354856517736982.<br/>
-Burgess, Jean, Joshua Green, Henry Jenkins, und John Hartley. „YouTube : Online Video and Participatory Culture“, 2009, 186.
+<br/>_Primary_<br/>
+Uldam, Julie. „Online Civic Cultures: Debating Climate Change Activism on YouTube“. International Journal of Communication 7 (2013): 1185–1204.<br/><br/>
+_Additional_<br/>Tereick, Jana. „Die ‚Klimalüge ‘auf YouTube. Eine korpusgestützte Diskursanalyse der Aushandlung subversiver Positionen in der partizipatorischen Kultur“. Online-Diskurse. Theorien und Methoden transmedialer Online-Diskursforschung, 2013, 226–257.<br/>
+Shapiro, Matthew A., und Han Woo Park. „Climate Change and YouTube: Deliberation Potential in Post-video Discussions“. Environmental Communication 12, Nr. 1 (2. Januar 2018): 115–31. https://doi.org/10.1080/17524032.2017.1289108.<br/>
 
 ### 7.1.21    Seminar project pitches and collaborative brainstorming (I)
 
