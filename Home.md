@@ -55,7 +55,7 @@ Amini, Hessam & Farahnak, Farhood & Kosseim, Leila. (2019). Natural Language Pro
 
 Belinkov, Yonatan & Durrani, Nadir & Dalvi, Fahim & Sajjad, Hassan & Glass, James. (2020). On the Linguistic Representational Power of Neural Machine Translation Models. Computational Linguistics. 46. 1-57. 10.1162/COLI_a_00367. 
 
-### 3.12.20   Machine Learning (clustering and visualization)
+### 3.12.20   Clustering and visualization
 
 **Literature**<br/> 
 Xu, D., Tian, Y. A Comprehensive Survey of Clustering Algorithms. Ann. Data. Sci. 2, 165–193 (2015). https://doi.org/10.1007/s40745-015-0040-1
