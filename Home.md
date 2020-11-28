@@ -70,16 +70,17 @@ Sorzano, Carlos & Vargas, Javier & Montano, A.. (2014). A survey of dimensionali
 Molnar, Christoph. "Interpretable machine learning. A Guide for Making Black Box Models Explainable", 2019. https://christophm.github.io/interpretable-ml-book/.
 
 
-### 10.12.20  Qualitative Research Methods - Grounded Theory, discourse and practice analysis
-Literature:<br/> 
+### 10.12.20  Combining qualitative research methods with machine learning
+Literature:<br/><br/>
+_Primary_<br/> 
+Baumer, Eric P. S., Drew Siedel, Lena McDonnell, Jiayun Zhong, Patricia Sittikul, und Micki McGee. „Topicalizer: reframing core concepts in machine learning visualization by co-designing for interpretivist scholarship“. Human–Computer Interaction 35, Nr. 5–6 (1. November 2020): 452–80. https://doi.org/10.1080/07370024.2020.1734460.<br/> 
+
+_Additional_<br/> 
 Baumer, Eric P. S., David Mimno, Shion Guha, Emily Quan, und Geri K. Gay. „Comparing Grounded Theory and Topic Modeling: Extreme Divergence or Unlikely Convergence?“ Journal of the Association for Information Science and Technology 68, Nr. 6 (Juni 2017): 1397–1410. https://doi.org/10.1002/asi.23786.<br/>
+Jones, Rodney H., Alice Chik, und Christoph A. Hafner, Hrsg. Discourse and Digital Practices: Doing Discourse Analysis in the Digital Age. London ; New York: Routledge, Taylor & Francis Group, 2015.<br/>
 Charmaz, Kathy. Constructing Grounded Theory: A Practical Guide through Qualitative Analysis. London; Thousand Oaks, Calif.: Sage Publications, 2006.<br/>
 
-Jones, Rodney H., Alice Chik, und Christoph A. Hafner, Hrsg. Discourse and Digital Practices: Doing Discourse Analysis in the Digital Age. London ; New York: Routledge, Taylor & Francis Group, 2015.<br/>
-
-
-
-### 17.12.20  Platform practice and culture: how do people interact on specific platforms? What does our data tell us about these practices? Focus on YouTube with further look at Twitter and Telegram
+### 17.12.20  How setting matters: platform practices and culture (the case of YouTube) 
 
 Literature:<br/>
 Rieder, Bernhard, Ariadna Matamoros-Fernández, und Òscar Coromina. „From ranking algorithms to ‘ranking cultures’: Investigating the modulation of visibility in YouTube search results“. Convergence 24, Nr. 1 (1. Februar 2018): 50–68. https://doi.org/10.1177/1354856517736982.<br/>
