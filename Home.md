@@ -31,7 +31,7 @@ Uldam, Julie. „Online Civic Cultures: Debating Climate Change Activism on YouT
 
 ### 19.11.20  Data collection 
 [Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/3_session_CSMA_Seminar.pdf)<br/><br/>
-**Literature**<br/>
+**Literature**
 
 <br/>_Primary_<br/>
 Association of Internet Researchers. „Internet Research: Ethical Guidelines 3.0“, 6. Oktober 2019. https://aoir.org/reports/ethics3.pdf<br/>
@@ -50,7 +50,7 @@ https://gephi.org
 
 ### 26.11.20  Language Models
 [Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/4_session_CSMA_Seminar.pdf)<br/>
-Literature:<br/>
+**Literature**<br/>
 Cer, Daniel Matthew, Yinfei Yang, Sheng-yi Kong, Nan Hua, Nicole Limtiaco, Rhomni St. John, Noah Constant, Mario Guajardo-Cespedes, Steve Yuan, C. Tar, Yun-Hsuan Sung, B. Strope and R. Kurzweil. “Universal Sentence Encoder.” ArXiv abs/1803.11175 (2018): n. pag.
 
 Amini, Hessam & Farahnak, Farhood & Kosseim, Leila. (2019). Natural Language Processing: An Overview. 10.1142/9789811203527_0003. 
@@ -59,7 +59,7 @@ Belinkov, Yonatan & Durrani, Nadir & Dalvi, Fahim & Sajjad, Hassan & Glass, Jame
 
 ### 3.12.20   Machine Learning (clustering and visualization)
 
-Literature:<br/> 
+**Literature**<br/> 
 Xu, D., Tian, Y. A Comprehensive Survey of Clustering Algorithms. Ann. Data. Sci. 2, 165–193 (2015). https://doi.org/10.1007/s40745-015-0040-1
 Saxena, Amit & Prasad, Mukesh & Gupta, Akshansh & Bharill, Neha & Patel, op & Tiwari, Aruna & Er, Meng & Ding, Weiping & Lin, Chin-Teng. (2017). A Review of Clustering Techniques and Developments. Neurocomputing. 267. 10.1016/j.neucom.2017.06.053. 
 
@@ -69,7 +69,7 @@ Molnar, Christoph. "Interpretable machine learning. A Guide for Making Black Box
 
 
 ### 10.12.20  Combining qualitative research methods with machine learning
-Literature:<br/><br/>
+**Literature**<br/><br/>
 _Primary_<br/> 
 Baumer, Eric P. S., Drew Siedel, Lena McDonnell, Jiayun Zhong, Patricia Sittikul, und Micki McGee. „Topicalizer: reframing core concepts in machine learning visualization by co-designing for interpretivist scholarship“. Human–Computer Interaction 35, Nr. 5–6 (1. November 2020): 452–80. https://doi.org/10.1080/07370024.2020.1734460.<br/> 
 
@@ -81,7 +81,7 @@ Chen, Nan-Chen, Margaret Drouhard, Rafal Kocielnik, Jina Suh, und Cecilia R Arag
 
 ### 17.12.20  How setting matters: platform practices and culture (the case of YouTube) 
 
-Literature:<br/>
+**Literature**<br/>
 Rieder, Bernhard, Ariadna Matamoros-Fernández, und Òscar Coromina. „From ranking algorithms to ‘ranking cultures’: Investigating the modulation of visibility in YouTube search results“. Convergence 24, Nr. 1 (1. Februar 2018): 50–68. https://doi.org/10.1177/1354856517736982.<br/>
 Burgess, Jean, Joshua Green, Henry Jenkins, und John Hartley. „YouTube : Online Video and Participatory Culture“, 2009, 186.
 
@@ -104,6 +104,7 @@ Rogers, Richard, und Sabine Niederer, eds. The Politics of Social Media Manipula
 
 Literature:<br/>
 Allgaier, Joachim. „Science and Environmental Communication on YouTube: Strategically Distorted Communications in Online Videos on Climate Change and Climate Engineering“. Frontiers in Communication 4 (2019). https://doi.org/10.3389/fcomm.2019.00036.<br/>
+Phadke, Shruti, Mattia Samory, und Tanushree Mitra. „What Makes People Join Conspiracy Communities?: Role of Social Factors in Conspiracy Engagement“, 9. September 2020. https://arxiv.org/abs/2009.04527v2.<br/>
 Tingley, Dustin, und Gernot Wagner. „Solar Geoengineering and the Chemtrails Conspiracy on Social Media“. Palgrave Communications 3, Nr. 1 (31. Oktober 2017): 1–7. https://doi.org/10.1057/s41599-017-0014-3.<br/>
 
 
