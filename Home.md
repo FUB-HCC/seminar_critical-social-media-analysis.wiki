@@ -90,7 +90,7 @@ Shapiro, Matthew A., und Han Woo Park. „Climate Change and YouTube: Deliberati
 
 ### 21.1.21   Uncertain knowledge: robustness of science-related information in the unedited public sphere of online platforms.
 
-Literature:<br/><br/>
+**Literature**<br/><br/>
 _Primary_<br/> 
 Bimber, Bruce, und Homero Gil de Zúñiga. „The Unedited Public Sphere“. New Media & Society 22, Nr. 4 (1. April 2020): 700–715. https://doi.org/10.1177/1461444819893980.<br/><br/>
 _Additional_<br/>
