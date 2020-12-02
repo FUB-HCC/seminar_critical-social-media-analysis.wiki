@@ -69,10 +69,10 @@ Molnar, Christoph. "Interpretable machine learning. A Guide for Making Black Box
 ### 10.12.20  Combining qualitative research methods with machine learning
 **Literature**<br/><br/>
 _Primary_<br/> 
-Baumer, Eric P. S., Drew Siedel, Lena McDonnell, Jiayun Zhong, Patricia Sittikul, und Micki McGee. „Topicalizer: reframing core concepts in machine learning visualization by co-designing for interpretivist scholarship“. Human–Computer Interaction 35, Nr. 5–6 (1. November 2020): 452–80. https://doi.org/10.1080/07370024.2020.1734460.<br/> 
+Baumer, Eric P. S., David Mimno, Shion Guha, Emily Quan, und Geri K. Gay. „Comparing Grounded Theory and Topic Modeling: Extreme Divergence or Unlikely Convergence?“ Journal of the Association for Information Science and Technology 68, Nr. 6 (Juni 2017): 1397–1410. https://cpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/c/3483/files/2017/02/Muller2016-Machine-2bp3h65.pdf<br/> 
 
 _Additional_<br/>
-Baumer, Eric P. S., David Mimno, Shion Guha, Emily Quan, und Geri K. Gay. „Comparing Grounded Theory and Topic Modeling: Extreme Divergence or Unlikely Convergence?“ Journal of the Association for Information Science and Technology 68, Nr. 6 (Juni 2017): 1397–1410. https://doi.org/10.1002/asi.23786.<br/>
+Baumer, Eric P. S., Drew Siedel, Lena McDonnell, Jiayun Zhong, Patricia Sittikul, und Micki McGee. „Topicalizer: reframing core concepts in machine learning visualization by co-designing for interpretivist scholarship“. Human–Computer Interaction 35, Nr. 5–6 (1. November 2020): 452–80. https://doi.org/10.1080/07370024.2020.1734460.<br/>
 Jones, Rodney H., Alice Chik, und Christoph A. Hafner, Hrsg. Discourse and Digital Practices: Doing Discourse Analysis in the Digital Age. London ; New York: Routledge, Taylor & Francis Group, 2015.<br/>
 
 
