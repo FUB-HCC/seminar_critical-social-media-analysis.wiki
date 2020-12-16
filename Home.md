@@ -72,7 +72,7 @@ Baumer, Eric P. S., David Mimno, Shion Guha, Emily Quan, und Geri K. Gay. „Com
 
 _Additional_<br/>
 Baumer, Eric P. S., Drew Siedel, Lena McDonnell, Jiayun Zhong, Patricia Sittikul, und Micki McGee. „Topicalizer: reframing core concepts in machine learning visualization by co-designing for interpretivist scholarship“. Human–Computer Interaction 35, Nr. 5–6 (1. November 2020): 452–80. https://doi.org/10.1080/07370024.2020.1734460.<br/>
-Charmaz, Kathy. Constructing Grounded Theory: A Practical Guide through Qualitative Analysis. London; Thousand Oaks, Calif.: Sage Publications, 2006.
+Charmaz, Kathy. Constructing Grounded Theory: A Practical Guide through Qualitative Analysis. London; Thousand Oaks, Calif.: Sage Publications, 2006.<br/>
 Jones, Rodney H., Alice Chik, und Christoph A. Hafner, Hrsg. Discourse and Digital Practices: Doing Discourse Analysis in the Digital Age. London ; New York: Routledge, Taylor & Francis Group, 2015.<br/>
 Pentzold, Christian, and Manuel Menke. „Conceptualizing the Doings and Sayings of Media Practices: Expressive Performance, Communicative Understanding, and Epistemic Discourse“, 2020, 21.<br/>
 
