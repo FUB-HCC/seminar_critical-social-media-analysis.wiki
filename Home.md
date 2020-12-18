@@ -15,7 +15,7 @@ While students will experiment with various tools for data extraction, visualiza
 
 ### 4.11.20   Welcome, introduction and organization
 [Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/1_session_CSMA_Seminar.pdf)<br/>
-<br/>Literature:<br/>
+<br/>**Literature**<br/>
 Agre, Philip. „Toward a critical technical practice: Lessons learned in trying to reform AI“. Social Science, Technical Systems and Cooperative Work: Beyond the Great Divide. Erlbaum, 1997.
 
 
