@@ -55,6 +55,7 @@ Amini, Hessam & Farahnak, Farhood & Kosseim, Leila. (2019). Natural Language Pro
 Belinkov, Yonatan & Durrani, Nadir & Dalvi, Fahim & Sajjad, Hassan & Glass, James. (2020). On the Linguistic Representational Power of Neural Machine Translation Models. Computational Linguistics. 46. 1-57. 10.1162/COLI_a_00367. 
 
 ### 3.12.20   Clustering and visualization
+[Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/5_session_CSMA_Seminar.pdf)<br/>
 
 **Literature**<br/> 
 Xu, D., Tian, Y. A Comprehensive Survey of Clustering Algorithms. Ann. Data. Sci. 2, 165–193 (2015). https://doi.org/10.1007/s40745-015-0040-1
@@ -66,6 +67,7 @@ Molnar, Christoph. "Interpretable machine learning. A Guide for Making Black Box
 
 
 ### 10.12.20  Combining qualitative research methods with machine learning
+[Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/6_session_CSMA_Seminar.pdf)<br/>
 **Literature**<br/><br/>
 _Primary_<br/> 
 Baumer, Eric P. S., David Mimno, Shion Guha, Emily Quan, und Geri K. Gay. „Comparing Grounded Theory and Topic Modeling: Extreme Divergence or Unlikely Convergence?“ Journal of the Association for Information Science and Technology 68, Nr. 6 (Juni 2017): 1397–1410. https://cpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/c/3483/files/2017/02/Muller2016-Machine-2bp3h65.pdf<br/> 
@@ -78,7 +80,7 @@ Pentzold, Christian, and Manuel Menke. „Conceptualizing the Doings and Sayings
 
 
 ### 17.12.20  Political engagement around climate change on YouTube 
-
+[Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/7_session_CSMA_Seminar.pdf)<br/>
 **Literature**<br/>
 <br/>_Primary_<br/>
 Uldam, Julie, and Tina Askanius. „Online Civic Cultures: Debating Climate Change Activism on YouTube“. International Journal of Communication 7 (2013): 1185–1204.<br/><br/>
