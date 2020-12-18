@@ -46,7 +46,7 @@ https://gephi.org
 
 
 ### 26.11.20  Language Models
-[Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/4_session_CSMA_Seminar.pdf)<br/>
+[Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/4_session_CSMA_Seminar.pdf)<br/><br/>
 **Literature**<br/>
 Cer, Daniel Matthew, Yinfei Yang, Sheng-yi Kong, Nan Hua, Nicole Limtiaco, Rhomni St. John, Noah Constant, Mario Guajardo-Cespedes, Steve Yuan, C. Tar, Yun-Hsuan Sung, B. Strope and R. Kurzweil. “Universal Sentence Encoder.” ArXiv abs/1803.11175 (2018): n. pag.
 
@@ -67,7 +67,7 @@ Molnar, Christoph. "Interpretable machine learning. A Guide for Making Black Box
 
 
 ### 10.12.20  Combining qualitative research methods with machine learning
-[Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/6_session_CSMA_Seminar.pdf)<br/>
+[Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/6_session_CSMA_Seminar.pdf)<br/><br/>
 **Literature**<br/><br/>
 _Primary_<br/> 
 Baumer, Eric P. S., David Mimno, Shion Guha, Emily Quan, und Geri K. Gay. „Comparing Grounded Theory and Topic Modeling: Extreme Divergence or Unlikely Convergence?“ Journal of the Association for Information Science and Technology 68, Nr. 6 (Juni 2017): 1397–1410. https://cpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/c/3483/files/2017/02/Muller2016-Machine-2bp3h65.pdf<br/> 
@@ -80,7 +80,7 @@ Pentzold, Christian, and Manuel Menke. „Conceptualizing the Doings and Sayings
 
 
 ### 17.12.20  Political engagement around climate change on YouTube 
-[Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/7_session_CSMA_Seminar.pdf)<br/>
+[Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/7_session_CSMA_Seminar.pdf)<br/><br/>
 **Literature**<br/>
 <br/>_Primary_<br/>
 Uldam, Julie, and Tina Askanius. „Online Civic Cultures: Debating Climate Change Activism on YouTube“. International Journal of Communication 7 (2013): 1185–1204.<br/><br/>
