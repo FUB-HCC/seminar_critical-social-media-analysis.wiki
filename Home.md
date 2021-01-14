@@ -91,15 +91,14 @@ Shapiro, Matthew A., und Han Woo Park. „Climate Change and YouTube: Deliberati
 
 ### 14.1.21   Conceptual work for team projects (II)
 
-### 21.1.21   Uncertain knowledge: robustness of science-related information in the unedited public sphere of online platforms.
+### 21.1.21   Uncertain knowledge: debates about science-related information in the unedited public sphere of online platforms.
 
 **Literature**<br/><br/>
 _Primary_<br/> 
-Bimber, Bruce, und Homero Gil de Zúñiga. „The Unedited Public Sphere“. New Media & Society 22, Nr. 4 (1. April 2020): 700–715. https://doi.org/10.1177/1461444819893980.<br/><br/>
+Hirsbrunner, Simon David. Negotiating the Data Deluge on YouTube: practices of knowledge appropriation and articulated ambiguity around visual scenarios of sea-level rise futures. Front. Commun. doi: 10.3389/fcomm.2021.613167<br/><br/> (PDF available on Whiteboard)
 _Additional_<br/>
+Bimber, Bruce, und Homero Gil de Zúñiga. (2020). „The Unedited Public Sphere“. New Media & Society 22, Nr. 4 (1. April 2020): 700–715. https://doi.org/10.1177/1461444819893980.<br/>
 Sundar, S Shyam. „The MAIN Model: A Heuristic Approach to Understanding Technology Effects on Credibility“. Digital Media, 2008, 28.<br/>
-Rieder, Gernot, und Judith Simon. „Datatrust: Or, the Political Quest for Numerical Evidence and the Epistemologies of Big Data“. Big Data & Society 3, Nr. 1 (1. Juni 2016): 2053951716649398. https://doi.org/10.1177/2053951716649398.<br/>
-Rogers, Richard, und Sabine Niederer, eds. The Politics of Social Media Manipulation. Amsterdam University Press, 2020.
 
 
 ### 28.1.21   Conspiracy narratives on YouTube: the case of climate engineering and chemtrails on YouTube
@@ -107,6 +106,7 @@ Rogers, Richard, und Sabine Niederer, eds. The Politics of Social Media Manipula
 **Literature**<br/>
 Allgaier, Joachim. „Science and Environmental Communication on YouTube: Strategically Distorted Communications in Online Videos on Climate Change and Climate Engineering“. Frontiers in Communication 4 (2019). https://doi.org/10.3389/fcomm.2019.00036.<br/>
 Phadke, Shruti, Mattia Samory, und Tanushree Mitra. „What Makes People Join Conspiracy Communities?: Role of Social Factors in Conspiracy Engagement“, 9. September 2020. https://arxiv.org/abs/2009.04527v2.<br/>
+Rogers, Richard, und Sabine Niederer, eds. The Politics of Social Media Manipulation. Amsterdam University Press, 2020.<br/>
 Tingley, Dustin, und Gernot Wagner. „Solar Geoengineering and the Chemtrails Conspiracy on Social Media“. Palgrave Communications 3, Nr. 1 (31. Oktober 2017): 1–7. https://doi.org/10.1057/s41599-017-0014-3.<br/>
 
 
