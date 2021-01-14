@@ -97,7 +97,7 @@ Shapiro, Matthew A., und Han Woo Park. „Climate Change and YouTube: Deliberati
 (PDFs available on Whiteboard)
 <br/><br/>
 _Primary_<br/> 
-Hirsbrunner, Simon David. "Negotiating the Data Deluge on YouTube: practices of knowledge appropriation and articulated ambiguity around visual scenarios of sea-level rise futures". Front. Commun., 2021 (in press). doi: 10.3389/fcomm.2021.613167<br/><br/>
+Hirsbrunner, Simon David. "Negotiating the Data Deluge on YouTube: practices of knowledge appropriation and articulated ambiguity around visual scenarios of sea-level rise futures". Front. Commun. (2021, in press). doi: 10.3389/fcomm.2021.613167<br/><br/>
 _Additional_<br/>
 Bimber, Bruce, und Homero Gil de Zúñiga. „The Unedited Public Sphere“. New Media & Society 22, Nr. 4 (1. April 2020): 700–715. https://doi.org/10.1177/1461444819893980.<br/>
 Sundar, S Shyam. „The MAIN Model: A Heuristic Approach to Understanding Technology Effects on Credibility“. Digital Media, 2008, 28.<br/>
