@@ -90,7 +90,7 @@ Shapiro, Matthew A., und Han Woo Park. „Climate Change and YouTube: Deliberati
 ### 7.1.21    Conceptual work for team projects (I)
 
 ### 14.1.21   Conceptual work for team projects (II)
-
+[Lecture slides](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/9_session_CSMA_Seminar.pdf)<br/>
 ### 21.1.21   Uncertain knowledge: debates about science-related information in the unedited public sphere of online platforms.
 
 **Literature**<br/>
