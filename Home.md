@@ -106,9 +106,10 @@ Sundar, S Shyam. „The MAIN Model: A Heuristic Approach to Understanding Techno
 ### 28.1.21   Conspiracy narratives on YouTube: the case of climate engineering and chemtrails on YouTube
 
 **Literature**<br/>
-Allgaier, Joachim. „Science and Environmental Communication on YouTube: Strategically Distorted Communications in Online Videos on Climate Change and Climate Engineering“. Frontiers in Communication 4 (2019). https://doi.org/10.3389/fcomm.2019.00036.<br/>
+Allgaier, Joachim (2019). „Science and Environmental Communication on YouTube: Strategically Distorted Communications in Online Videos on Climate Change and Climate Engineering“. Frontiers in Communication 4. https://doi.org/10.3389/fcomm.2019.00036.<br/>
 Phadke, Shruti, Mattia Samory, und Tanushree Mitra. „What Makes People Join Conspiracy Communities?: Role of Social Factors in Conspiracy Engagement“, 9. September 2020. https://arxiv.org/abs/2009.04527v2.<br/>
 Rogers, Richard, und Sabine Niederer, eds. The Politics of Social Media Manipulation. Amsterdam University Press, 2020.<br/>
+Schäfer, S. and S. Low (2018). The Discursive Politics of Expertise: What Matters for Geoengineering Research and Governance? In Trentmann, F., A.-B. Sum and M. Rivera (eds.) Work in Progress: Environment and Economy in the Hands of Experts, Munich: Oekom, pp. 291-312.
 Tingley, Dustin, und Gernot Wagner. „Solar Geoengineering and the Chemtrails Conspiracy on Social Media“. Palgrave Communications 3, Nr. 1 (31. Oktober 2017): 1–7. https://doi.org/10.1057/s41599-017-0014-3.<br/>
 
 
