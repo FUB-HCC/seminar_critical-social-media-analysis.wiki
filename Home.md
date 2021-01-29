@@ -114,11 +114,10 @@ Schäfer, S. and S. Low (2018). The Discursive Politics of Expertise: What Matte
 Tingley, Dustin, und Gernot Wagner. „Solar Geoengineering and the Chemtrails Conspiracy on Social Media“. Palgrave Communications 3, Nr. 1 (31. Oktober 2017): 1–7. https://doi.org/10.1057/s41599-017-0014-3.<br/>
 
 
-### 4.2.21    Tone and ambiguity in social media debate: a challenge for machine learning?
+### 4.2.21    Automatic Hate-speech detection on YouTube: Limitations and adversarial attacks
 
 **Literature**<br/>
-Chen, Nan-Chen, Margaret Drouhard, Rafal Kocielnik, Jina Suh, und Cecilia R Aragon. „Using Machine Learning to Support Qualitative Coding in Social Science: Shifting The Focus to Ambiguity“. ACM Transactions on Interactive Intelligent Systems 9, Nr. 4 (2018): 21.<br/>
-
+Tommi Gröndahl, Luca Pajola, Mika Juuti, Mauro Conti, and N. Asokan. 2018. All You Need is "Love": Evading Hate Speech Detection. In Proceedings of the 11th ACM Workshop on Artificial Intelligence and Security (AISec '18). Association for Computing Machinery, New York, NY, USA, 2–12. DOI:https://doi.org/10.1145/3270101.3270103
 
 ### 11.2.21   Seminar projects (I) - final presentations and discussion 
 
