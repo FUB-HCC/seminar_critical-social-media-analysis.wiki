@@ -133,4 +133,6 @@ Participants agree and act according to the following Code of Conduct: https://w
 Asynchronous learning (between sessions) will be organized in the issues section of this Github Repository.<br/></details> 
 
 ## How to pass this seminar
-![CourseGrading](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/grading/grading_guidelines.png)
+![CourseGrading](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/grading/CSMA_grading_guidelines.png)<br/>
+[Detailed grading critera](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/4_session_CSMA_Seminar.pdf)<br/>
+
