@@ -134,5 +134,5 @@ Asynchronous learning (between sessions) will be organized in the issues section
 
 ## How to pass this seminar
 ![CourseGrading](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/grading/CSMA_grading_guidelines.png)<br/>
-[Detailed grading critera](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/Slides_sessions/4_session_CSMA_Seminar.pdf)<br/>
+[Detailed grading critera](https://github.com/FUB-HCC/seminar_critical-social-media-analysis/blob/master/grading/CSMA-detailed-requirements-and-grading-criteria.pdf)<br/>
 
